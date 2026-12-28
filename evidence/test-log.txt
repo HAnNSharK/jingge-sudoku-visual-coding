@@ -1,0 +1,5 @@
+Initial Chromium QA attempt: 4 pre-browser algorithm assertions PASS.
+Browser launch BLOCKED: /usr/bin/chromium wrapper cannot find /usr/lib/chromium/chromium.
+Official Playwright headless browser download BLOCKED (HTTP 403).
+Cloud CUA local HTTP connection refused. No screenshot captured on this executor.
+Actual logic and puzzle evidence recorded in logic-results.json and puzzle-results.json.

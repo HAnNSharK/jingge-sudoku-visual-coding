@@ -1,0 +1,37 @@
+PASS 81 cells and 9 rows
+PASS default medium puzzle
+PASS fixed input/erase/notes locked and no history
+PASS given hint no charge
+PASS unselected hint no charge
+PASS row conflict
+PASS keyboard undo clears conflict
+PASS column conflict independent
+PASS box conflict independent
+PASS navigation clamps edge
+PASS navigation moves focus
+PASS multiple notes uncounted
+PASS duplicate note toggled
+PASS Cmd+Z restores note
+PASS delete clears notes
+PASS undo erase restores notes
+PASS keyboard fill clears notes
+PASS undo number restores notes
+PASS hint correct plus budget
+PASS correct hint no charge
+PASS undo hint restores notes and budget
+PASS hint corrects wrong value
+PASS hint limit 3
+PASS timer increments
+PASS restart clears all
+PASS backspace clears answer
+PASS full invalid grid does not win
+PASS valid grid wins
+PASS winning timer frozen
+PASS win restart
+PASS switch easy
+PASS finish easy
+PASS switch medium
+PASS finish medium
+PASS switch hard
+PASS finish hard
+36/36 PASS

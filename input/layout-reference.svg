@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">静格数独 · 桌面设计参考</title><desc id="desc">暖纸色，墨绿型，左九宫格，右状态和输入操作的原创布局参考。</desc>
+<defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#304032" flood-opacity=".06"/></filter></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#223a32}.k{font-size:10px;font-weight:700;letter-spacing:1.75px;fill:#34795d}.muted{fill:#66776d}.num{font-family:Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1440" height="900" fill="#f4f2ea" stroke="none" rx="0" />
+<rect x="0" y="0" width="1440" height="74" fill="#f7f5ee" stroke="none" rx="0" />
+<path d="M0 74 L1440 74" stroke="#dedfd6" stroke-width="1" fill="none"/>
+<rect x="182" y="20" width="9" height="9" fill="#dce6d9" stroke="none" rx="2" />
+<rect x="194" y="20" width="9" height="9" fill="#438267" stroke="none" rx="2" />
+<rect x="206" y="20" width="9" height="9" fill="#dce6d9" stroke="none" rx="2" />
+<rect x="182" y="32" width="9" height="9" fill="#438267" stroke="none" rx="2" />
+<rect x="194" y="32" width="9" height="9" fill="#438267" stroke="none" rx="2" />
+<rect x="206" y="32" width="9" height="9" fill="#438267" stroke="none" rx="2" />
+<rect x="182" y="44" width="9" height="9" fill="#dce6d9" stroke="none" rx="2" />
+<rect x="194" y="44" width="9" height="9" fill="#438267" stroke="none" rx="2" />
+<rect x="206" y="44" width="9" height="9" fill="#dce6d9" stroke="none" rx="2" />
+<text x="230" y="36" font-size="20" font-weight="700" text-anchor="start" >静格数独</text>
+<text x="230" y="51" font-size="9" font-weight="700" text-anchor="start" fill="#66776d" style="fill:#66776d" letter-spacing="2">JING GRID</text>
+<text x="1258" y="41" font-size="10" font-weight="600" text-anchor="end" fill="#66776d" style="fill:#66776d" letter-spacing="1.3">● DAILY MOMENT  /  静心一刻</text>
+<text x="182" y="116" font-size="11" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.5">● 逻辑练习  /  LOGIC PRACTICE</text>
+<text x="182" y="163" font-size="43" font-weight="700" text-anchor="start" font-family="Noto Serif CJK SC,Songti SC,serif">留一格，给自己。</text>
+<text x="182" y="191" font-size="14" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >九宫之间，只需要耐心、观察与一点点灵感。</text>
+<text x="980" y="138" font-size="12" font-weight="700" text-anchor="start" >题目难度  DIFFICULTY</text>
+<rect x="980" y="148" width="278" height="45" fill="#e7e8df" stroke="none" rx="10" />
+<rect x="1074" y="152" width="90" height="37" fill="#223a32" stroke="none" rx="7" />
+<text x="1028" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#66776d" style="fill:#66776d" >入门</text>
+<text x="1119" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#fffdf6" style="fill:#fffdf6" >进阶</text>
+<text x="1210" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#66776d" style="fill:#66776d" >挑战</text>
+<rect x="182" y="222" width="636" height="642" fill="#fffdf7" stroke="#dfe2d7" rx="18" filter="url(#shadow)"/>
+<text x="206" y="255" font-size="10" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.7">PUZZLE 01</text>
+<text x="206" y="285" font-size="21" font-weight="700" text-anchor="start" >一方九宫</text>
+<rect x="689" y="255" width="105" height="25" fill="#f0f5ec" stroke="#dce5d7" rx="14" />
+<text x="741.5" y="271" font-size="10" font-weight="500" text-anchor="middle" fill="#385a45" style="fill:#385a45" >● 进阶 · 34 已知</text>
+<rect x="237" y="306" width="526" height="526" fill="#fffef9" stroke="#355346" rx="8" />
+<rect x="471.47777777777776" y="306.7" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="500.0" y="344.22222222222223" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">2</text>
+<rect x="588.3666666666667" y="306.7" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="616.8888888888888" y="344.22222222222223" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">1</text>
+<rect x="646.8111111111111" y="306.7" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="675.3333333333333" y="344.22222222222223" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">6</text>
+<rect x="705.2555555555556" y="306.7" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="733.7777777777777" y="344.22222222222223" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">9</text>
+<rect x="296.14444444444445" y="365.14444444444445" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="324.6666666666667" y="402.6666666666667" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">1</text>
+<rect x="354.5888888888889" y="365.14444444444445" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="383.11111111111114" y="402.6666666666667" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">9</text>
+<rect x="413.0333333333333" y="365.14444444444445" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="441.55555555555554" y="402.6666666666667" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">7</text>
+<rect x="471.47777777777776" y="365.14444444444445" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="500.0" y="402.6666666666667" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">5</text>
+<rect x="529.9222222222222" y="365.14444444444445" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="558.4444444444443" y="402.6666666666667" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">3</text>
+<rect x="237.7" y="423.5888888888889" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="266.22222222222223" y="461.11111111111114" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">4</text>
+<rect x="413.0333333333333" y="423.5888888888889" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="441.55555555555554" y="461.11111111111114" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">6</text>
+<rect x="529.9222222222222" y="423.5888888888889" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="558.4444444444443" y="461.11111111111114" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">1</text>
+<rect x="705.2555555555556" y="423.5888888888889" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="733.7777777777777" y="461.11111111111114" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">5</text>
+<rect x="237.7" y="482.0333333333333" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="266.22222222222223" y="519.5555555555555" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">2</text>
+<rect x="529.9222222222222" y="482.0333333333333" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="558.4444444444443" y="519.5555555555555" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">7</text>
+<rect x="705.2555555555556" y="482.0333333333333" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="733.7777777777777" y="519.5555555555555" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">8</text>
+<rect x="237.7" y="540.4777777777779" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="266.22222222222223" y="578.0" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">9</text>
+<rect x="413.0333333333333" y="540.4777777777779" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="441.55555555555554" y="578.0" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">5</text>
+<rect x="471.47777777777776" y="540.4777777777779" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="500.0" y="578.0" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">8</text>
+<rect x="237.7" y="598.9222222222222" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="266.22222222222223" y="636.4444444444443" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">5</text>
+<rect x="471.47777777777776" y="598.9222222222222" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="500.0" y="636.4444444444443" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">1</text>
+<rect x="529.9222222222222" y="598.9222222222222" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="558.4444444444443" y="636.4444444444443" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">6</text>
+<rect x="588.3666666666667" y="598.9222222222222" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="616.8888888888888" y="636.4444444444443" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">7</text>
+<rect x="705.2555555555556" y="598.9222222222222" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="733.7777777777777" y="636.4444444444443" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">3</text>
+<rect x="296.14444444444445" y="657.3666666666667" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="324.6666666666667" y="694.8888888888888" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">2</text>
+<rect x="471.47777777777776" y="657.3666666666667" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="500.0" y="694.8888888888888" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">7</text>
+<rect x="646.8111111111111" y="657.3666666666667" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="675.3333333333333" y="694.8888888888888" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">3</text>
+<rect x="705.2555555555556" y="657.3666666666667" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="733.7777777777777" y="694.8888888888888" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">4</text>
+<rect x="237.7" y="715.8111111111111" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="266.22222222222223" y="753.3333333333333" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">3</text>
+<rect x="354.5888888888889" y="715.8111111111111" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="383.11111111111114" y="753.3333333333333" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">4</text>
+<rect x="588.3666666666667" y="715.8111111111111" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="616.8888888888888" y="753.3333333333333" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">9</text>
+<rect x="646.8111111111111" y="715.8111111111111" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="675.3333333333333" y="753.3333333333333" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">1</text>
+<rect x="296.14444444444445" y="774.2555555555556" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="324.6666666666667" y="811.7777777777777" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">9</text>
+<rect x="471.47777777777776" y="774.2555555555556" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
+<text x="500.0" y="811.7777777777777" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">4</text>
+<path d="M295.44444444444446 306 L295.44444444444446 832" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M237 364.44444444444446 L763 364.44444444444446" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M353.8888888888889 306 L353.8888888888889 832" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M237 422.8888888888889 L763 422.8888888888889" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M412.3333333333333 306 L412.3333333333333 832" stroke="#355346" stroke-width="2" fill="none"/>
+<path d="M237 481.3333333333333 L763 481.3333333333333" stroke="#355346" stroke-width="2" fill="none"/>
+<path d="M470.77777777777777 306 L470.77777777777777 832" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M237 539.7777777777778 L763 539.7777777777778" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M529.2222222222222 306 L529.2222222222222 832" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M237 598.2222222222222 L763 598.2222222222222" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M587.6666666666666 306 L587.6666666666666 832" stroke="#355346" stroke-width="2" fill="none"/>
+<path d="M237 656.6666666666666 L763 656.6666666666666" stroke="#355346" stroke-width="2" fill="none"/>
+<path d="M646.1111111111111 306 L646.1111111111111 832" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M237 715.1111111111111 L763 715.1111111111111" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M704.5555555555555 306 L704.5555555555555 832" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<path d="M237 773.5555555555555 L763 773.5555555555555" stroke="#c9d4c8" stroke-width="1" fill="none"/>
+<rect x="237" y="306" width="526" height="526" fill="none" stroke="#355346" rx="8" stroke-width="2"/>
+<rect x="207" y="844" width="8" height="8" fill="#263d32" stroke="none" rx="2" />
+<text x="220" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >已知数字</text>
+<rect x="294" y="844" width="8" height="8" fill="#34795d" stroke="none" rx="2" />
+<text x="307" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >我的答案</text>
+<rect x="383" y="844" width="8" height="8" fill="#b9d2b6" stroke="none" rx="2" />
+<text x="396" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >候选笔记</text>
+<text x="794" y="852" font-size="10" font-weight="400" text-anchor="end" fill="#829084" style="fill:#829084" >每行、每列、每宫 1–9 各一次</text>
+<rect x="840" y="222" width="418" height="238" fill="#fffdf7" stroke="#dfe2d7" rx="18" filter="url(#shadow)"/>
+<text x="861" y="255" font-size="10" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.7">01 / STATUS</text>
+<text x="861" y="282" font-size="18" font-weight="700" text-anchor="start" >这一步，慢慢来</text>
+<text x="861" y="321" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >用时</text>
+<text x="1063" y="321" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >已填空格</text>
+<text x="861" y="357" font-size="31" font-weight="600" text-anchor="start" fill="#274b3a" style="fill:#274b3a" class="num">00:00</text>
+<text x="1063" y="357" font-size="31" font-weight="600" text-anchor="start" fill="#274b3a" style="fill:#274b3a" class="num">0</text>
+<text x="1087" y="356" font-size="16" font-weight="500" text-anchor="start" fill="#7a893e" style="fill:#7a893e" >/ 47</text>
+<path d="M1044 316 L1044 360" stroke="#dde2d7" stroke-width="1" fill="none"/>
+<text x="861" y="387" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >完成进度</text>
+<text x="1237" y="387" font-size="11" font-weight="700" text-anchor="end" fill="#34795d" style="fill:#34795d" >0%</text>
+<rect x="861" y="395" width="376" height="7" fill="#e6e9df" stroke="none" rx="4" />
+<text x="861" y="429" font-size="12" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >选一个空格，开始今天的练习。</text>
+<rect x="840" y="476" width="418" height="335" fill="#fffdf7" stroke="#dfe2d7" rx="18" filter="url(#shadow)"/>
+<text x="861" y="507" font-size="10" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.7">02 / TOOLS</text>
+<text x="861" y="534" font-size="18" font-weight="700" text-anchor="start" >落笔之前</text>
+<rect x="861" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
+<text x="905.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >↶</text>
+<text x="905.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >撤销</text>
+<rect x="957" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
+<text x="1001.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >⌫</text>
+<text x="1001.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >擦除</text>
+<rect x="1053" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
+<text x="1097.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >✎</text>
+<text x="1097.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >笔记</text>
+<text x="1132" y="561" font-size="9" font-weight="500" text-anchor="end" fill="#59755c" style="fill:#59755c" >关</text>
+<rect x="1149" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
+<text x="1193.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >✧</text>
+<text x="1193.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >提示</text>
+<text x="1228" y="561" font-size="9" font-weight="500" text-anchor="end" fill="#59755c" style="fill:#59755c" >3</text>
+<rect x="861" y="617" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="921" y="646" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">1</text>
+<text x="973" y="653" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >4</text>
+<rect x="988" y="617" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="1048" y="646" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">2</text>
+<text x="1100" y="653" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >6</text>
+<rect x="1115" y="617" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="1175" y="646" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">3</text>
+<text x="1227" y="653" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >5</text>
+<rect x="861" y="666" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="921" y="695" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">4</text>
+<text x="973" y="702" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >5</text>
+<rect x="988" y="666" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="1048" y="695" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">5</text>
+<text x="1100" y="702" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >5</text>
+<rect x="1115" y="666" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="1175" y="695" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">6</text>
+<text x="1227" y="702" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >6</text>
+<rect x="861" y="715" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="921" y="744" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">7</text>
+<text x="973" y="751" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >5</text>
+<rect x="988" y="715" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="1048" y="744" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">8</text>
+<text x="1100" y="751" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >7</text>
+<rect x="1115" y="715" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
+<text x="1175" y="744" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">9</text>
+<text x="1227" y="751" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >4</text>
+<rect x="861" y="774" width="376" height="26" fill="none" stroke="#d5dbd0" rx="8" />
+<text x="1049" y="791" font-size="12" font-weight="600" text-anchor="middle" fill="#69786d" style="fill:#69786d" >↻ 重开本题</text>
+<rect x="840" y="821" width="418" height="43" fill="none" stroke="#d2dacd" rx="12" stroke-dasharray="4 3"/>
+<text x="852" y="839" font-size="19" font-weight="400" text-anchor="start" fill="#73957c" style="fill:#73957c" >✳</text>
+<text x="877" y="838" font-size="11" font-weight="600" text-anchor="start" fill="#345d48" style="fill:#345d48" >不急，慢慢想。  1–9 落笔 · 方向键选格</text>
+<text x="877" y="854" font-size="10" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >N 笔记 · Ctrl/⌘+Z 撤销 · Delete 擦除</text>
+<text x="182" y="886" font-size="10" font-weight="400" text-anchor="start" fill="#829084" style="fill:#829084" >静格数独 · 01</text>
+<text x="1258" y="886" font-size="10" font-weight="400" text-anchor="end" fill="#829084" style="fill:#829084" >专注于当下，每一格都是小小的胜利。</text>
+</svg>

@@ -1,0 +1,151 @@
+{
+  "method": "Production JavaScript executed in isolated Node DOM event harness; not browser paint or touch evidence.",
+  "total": 36,
+  "passed": 36,
+  "tests": [
+    {
+      "test": "81 cells and 9 rows",
+      "status": "PASS"
+    },
+    {
+      "test": "default medium puzzle",
+      "status": "PASS"
+    },
+    {
+      "test": "fixed input/erase/notes locked and no history",
+      "status": "PASS"
+    },
+    {
+      "test": "given hint no charge",
+      "status": "PASS"
+    },
+    {
+      "test": "unselected hint no charge",
+      "status": "PASS"
+    },
+    {
+      "test": "row conflict",
+      "status": "PASS"
+    },
+    {
+      "test": "keyboard undo clears conflict",
+      "status": "PASS"
+    },
+    {
+      "test": "column conflict independent",
+      "status": "PASS"
+    },
+    {
+      "test": "box conflict independent",
+      "status": "PASS"
+    },
+    {
+      "test": "navigation clamps edge",
+      "status": "PASS"
+    },
+    {
+      "test": "navigation moves focus",
+      "status": "PASS"
+    },
+    {
+      "test": "multiple notes uncounted",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate note toggled",
+      "status": "PASS"
+    },
+    {
+      "test": "Cmd+Z restores note",
+      "status": "PASS"
+    },
+    {
+      "test": "delete clears notes",
+      "status": "PASS"
+    },
+    {
+      "test": "undo erase restores notes",
+      "status": "PASS"
+    },
+    {
+      "test": "keyboard fill clears notes",
+      "status": "PASS"
+    },
+    {
+      "test": "undo number restores notes",
+      "status": "PASS"
+    },
+    {
+      "test": "hint correct plus budget",
+      "status": "PASS"
+    },
+    {
+      "test": "correct hint no charge",
+      "status": "PASS"
+    },
+    {
+      "test": "undo hint restores notes and budget",
+      "status": "PASS"
+    },
+    {
+      "test": "hint corrects wrong value",
+      "status": "PASS"
+    },
+    {
+      "test": "hint limit 3",
+      "status": "PASS"
+    },
+    {
+      "test": "timer increments",
+      "status": "PASS"
+    },
+    {
+      "test": "restart clears all",
+      "status": "PASS"
+    },
+    {
+      "test": "backspace clears answer",
+      "status": "PASS"
+    },
+    {
+      "test": "full invalid grid does not win",
+      "status": "PASS"
+    },
+    {
+      "test": "valid grid wins",
+      "status": "PASS"
+    },
+    {
+      "test": "winning timer frozen",
+      "status": "PASS"
+    },
+    {
+      "test": "win restart",
+      "status": "PASS"
+    },
+    {
+      "test": "switch easy",
+      "status": "PASS"
+    },
+    {
+      "test": "finish easy",
+      "status": "PASS"
+    },
+    {
+      "test": "switch medium",
+      "status": "PASS"
+    },
+    {
+      "test": "finish medium",
+      "status": "PASS"
+    },
+    {
+      "test": "switch hard",
+      "status": "PASS"
+    },
+    {
+      "test": "finish hard",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "check": "easy",
+    "status": "PASS",
+    "clues": 42,
+    "solution_count": 1,
+    "seed": 1068301
+  },
+  {
+    "check": "medium",
+    "status": "PASS",
+    "clues": 34,
+    "solution_count": 1,
+    "seed": 1068302
+  },
+  {
+    "check": "hard",
+    "status": "PASS",
+    "clues": 27,
+    "solution_count": 1,
+    "seed": 1068303
+  },
+  {
+    "check": "deterministic regeneration",
+    "status": "PASS"
+  },
+  {
+    "check": "source SVG XML valid 1440x900",
+    "status": "PASS"
+  }
+]

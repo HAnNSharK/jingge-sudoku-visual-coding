@@ -1,0 +1,5 @@
+PASS easy 42 clues 1 unique solution
+PASS medium 34 clues 1 unique solution
+PASS hard 27 clues 1 unique solution
+PASS deterministic regeneration
+PASS reference SVG valid

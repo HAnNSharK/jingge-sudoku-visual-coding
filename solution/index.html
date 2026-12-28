@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f2ea"><title>静格数独 · JING GRID</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="./" aria-label="静格数独首页"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="brand-cn">静格数独<small>JING GRID</small></span></a>
+  <span class="edition"><span></span> DAILY MOMENT&nbsp; / &nbsp;静心一刻</span>
+</div></header>
+<main>
+  <section class="intro"><div><div class="eyebrow"><span></span> 逻辑练习 &nbsp; / &nbsp; LOGIC PRACTICE</div><h1>留一格，给自己。</h1><p>九宫之间，只需要耐心、观察与一点点灵感。</p></div>
+  <div class="difficulty"><div class="field-label">题目难度 <span>DIFFICULTY</span></div><div class="segmented" role="group" aria-label="题目难度"><button data-difficulty="easy" aria-pressed="false">入门</button><button data-difficulty="medium" aria-pressed="true">进阶</button><button data-difficulty="hard" aria-pressed="false">挑战</button></div></div></section>
+  <div class="game-layout">
+    <section class="board-card" aria-label="数独棋盘">
+      <div class="card-top"><div><span class="kicker">PUZZLE 01</span><h2 id="board-title">一方九宫</h2></div><div class="badge"><span></span><span id="puzzle-badge">进阶 · 34 已知</span></div></div>
+      <div class="board-wrap"><div id="board" class="board" role="grid" aria-label="九乘九数独" aria-rowcount="9" aria-colcount="9"></div></div>
+      <div class="board-footer"><span><i class="swatch fixed-swatch"></i> 已知数字</span><span><i class="swatch answer-swatch"></i> 我的答案</span><span><i class="swatch note-swatch"></i> 候选笔记</span><span class="grid-note">每行、每列、每宫 1–9 各一次</span></div>
+    </section>
+    <aside class="workspace" aria-label="数独操作区">
+      <section class="status-card panel" aria-labelledby="status-heading"><div class="section-name"><span class="kicker">01 / STATUS</span><h2 id="status-heading">这一步，慢慢来</h2></div><div class="metrics"><div><div class="metric-caption">用时</div><div id="timer" class="metric" aria-label="用时">00:00</div></div><div><div class="metric-caption">已填空格</div><div class="metric"><span id="filled">0</span><span class="metric-total"> / <span id="total">47</span></span></div></div></div><div class="progress-label"><span>完成进度</span><strong id="progress-text">0%</strong></div><div class="track" role="progressbar" aria-label="完成进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-bar"></div></div><p class="status-msg" id="status" aria-live="polite">选一个空格，开始今天的练习。</p></section>
+      <section class="controls-card panel" aria-labelledby="tool-heading"><div class="section-name"><span class="kicker">02 / TOOLS</span><h2 id="tool-heading">落笔之前</h2></div><div class="actions">
+        <button id="undo" class="action" type="button" disabled><span class="icon" aria-hidden="true">↶</span><span>撤销</span></button>
+        <button id="erase" class="action" type="button"><span class="icon" aria-hidden="true">⌫</span><span>擦除</span></button>
+        <button id="notes" class="action" type="button" aria-pressed="false"><span class="icon" aria-hidden="true">✎</span><span>笔记</span><small id="notes-label">关</small></button>
+        <button id="hint" class="action" type="button"><span class="icon" aria-hidden="true">✧</span><span>提示</span><small id="hints-left">3</small></button>
+      </div><div id="keypad" class="keypad" role="group" aria-label="数字键盘"></div>
+      <button id="restart" class="restart" type="button"><span aria-hidden="true">↻</span> 重开本题</button></section>
+      <div class="tip"><span aria-hidden="true">✳</span><p><b>不急，慢慢想。</b> 1–9 落笔 · 方向键选格<br><span>N 笔记 · Ctrl/⌘+Z 撤销 · Delete 擦除</span></p></div>
+    </aside>
+  </div>
+  <section id="win" class="win" hidden aria-live="polite"><span class="win-mark" aria-hidden="true">✓</span><div><h2>完成了，真棒！</h2><p id="win-detail"></p></div><button id="win-restart" type="button">再来一题</button></section>
+  <p class="footnote"><span>静格数独 · 01</span><span>专注于当下，每一格都是小小的胜利。</span></p>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
