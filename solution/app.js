@@ -132,7 +132,7 @@ document.addEventListener("keydown",e=>{
   }
 });
 setup();board.setAttribute("aria-busy","true");
-fetch("../input/puzzles.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
+fetch("../input/puzzles.json?v=english-1", {cache:"no-store"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
   if(!Array.isArray(data.puzzles)||data.puzzles.length!==3)throw Error("Invalid puzzle data");
   puzzles=data.puzzles;start();timer=setInterval(tick,250);
 }).catch(()=>{board.setAttribute("aria-busy","false");message("Puzzle data could not load. See the README for local HTTP setup.","warning");});
