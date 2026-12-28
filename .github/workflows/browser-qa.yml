@@ -1,0 +1,36 @@
+name: Browser quality gate
+on:
+  push:
+    paths:
+      - '.github/workflows/browser-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install QA browser (not runtime dependencies)
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Verify downloaded project
+        run: |
+          sha256sum -c MANIFEST.sha256
+          python tests/verify_puzzles.py
+          node tests/verify_logic.mjs
+          python tests/verify.py
+      - name: Preserve browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jing-grid-browser-evidence
+          path: |
+            evidence/*.png
+            evidence/test-results.json
+          retention-days: 14
