@@ -1,0 +1,213 @@
+{
+  "browser": "Chromium headless via Playwright Python (actual native HTML/CSS/JS rendering and DOM events)",
+  "total": 41,
+  "passed": 41,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "Unique solution easy",
+      "status": "PASS",
+      "detail": "42 clues; 1 solution"
+    },
+    {
+      "test": "Unique solution medium",
+      "status": "PASS",
+      "detail": "34 clues; 1 solution"
+    },
+    {
+      "test": "Unique solution hard",
+      "status": "PASS",
+      "detail": "27 clues; 1 solution"
+    },
+    {
+      "test": "Deterministic puzzle generation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "81 cells and nine semantic rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Medium selected by default",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Given cell locked for input, erase, and notes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Given cell creates no history",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Both conflicting cells are highlighted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Conflicting fill advances progress but not victory",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Ctrl+Z undoes wrong entry",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Arrow navigation and focus",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Multiple notes, note rendering, unchanged fill count",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Toggle the same candidate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Undo candidate removal",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Delete erases notes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Undo restores erased notes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Exit notes and enter by keyboard",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Undo answer restores notes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Hint enters correct digit, two remain",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Correct cell uses no hint",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Undo hint restores the budget",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Three hints per puzzle",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Timer advances",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Restart resets progress, hint budget, history, puzzle and timer",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Full board with conflict does not win",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Valid full board wins",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Winning freezes timer",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Restart available after victory",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Difficulty switching easy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Difficulty switching medium",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Difficulty switching hard",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "No uncaught JS errors or external requests",
+      "status": "PASS",
+      "detail": "[][]"
+    },
+    {
+      "test": "Responsive width 1440px",
+      "status": "PASS",
+      "detail": "board 526.0px, key 120.8×49.0"
+    },
+    {
+      "test": "Responsive width 1024px",
+      "status": "PASS",
+      "detail": "board 526.0px, key 108.0×49.0"
+    },
+    {
+      "test": "Responsive width 768px",
+      "status": "PASS",
+      "detail": "board 352.0px, key 81.3×49.0"
+    },
+    {
+      "test": "Responsive width 760px",
+      "status": "PASS",
+      "detail": "board 526.0px, key 227.3×49.0"
+    },
+    {
+      "test": "Responsive width 390px",
+      "status": "PASS",
+      "detail": "board 332.0px, key 104.0×49.0"
+    },
+    {
+      "test": "Responsive width 320px",
+      "status": "PASS",
+      "detail": "board 272.0px, key 80.7×49.0"
+    },
+    {
+      "test": "Touch selects cell and enters digit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Touch undo",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,5 +1,43 @@
-Initial Chromium QA attempt: 4 pre-browser algorithm assertions PASS.
-Browser launch BLOCKED: /usr/bin/chromium wrapper cannot find /usr/lib/chromium/chromium.
-Official Playwright headless browser download BLOCKED (HTTP 403).
-Cloud CUA local HTTP connection refused. No screenshot captured on this executor.
-Actual logic and puzzle evidence recorded in logic-results.json and puzzle-results.json.
+Actual Chromium browser QA — GitHub Actions run 52282318647
+PASS Unique solution easy 42 clues; 1 solution
+PASS Unique solution medium 34 clues; 1 solution
+PASS Unique solution hard 27 clues; 1 solution
+PASS Deterministic puzzle generation
+PASS 81 cells and nine semantic rows
+PASS Medium selected by default
+PASS Given cell locked for input, erase, and notes
+PASS Given cell creates no history
+PASS Both conflicting cells are highlighted
+PASS Conflicting fill advances progress but not victory
+PASS Ctrl+Z undoes wrong entry
+PASS Arrow navigation and focus
+PASS Multiple notes, note rendering, unchanged fill count
+PASS Toggle the same candidate
+PASS Undo candidate removal
+PASS Delete erases notes
+PASS Undo restores erased notes
+PASS Exit notes and enter by keyboard
+PASS Undo answer restores notes
+PASS Hint enters correct digit, two remain
+PASS Correct cell uses no hint
+PASS Undo hint restores the budget
+PASS Three hints per puzzle
+PASS Timer advances
+PASS Restart resets progress, hint budget, history, puzzle and timer
+PASS Full board with conflict does not win
+PASS Valid full board wins
+PASS Winning freezes timer
+PASS Restart available after victory
+PASS Difficulty switching easy
+PASS Difficulty switching medium
+PASS Difficulty switching hard
+PASS No uncaught JS errors or external requests [][]
+PASS Responsive width 1440px board 526.0px, key 120.8×49.0
+PASS Responsive width 1024px board 526.0px, key 108.0×49.0
+PASS Responsive width 768px board 352.0px, key 81.3×49.0
+PASS Responsive width 760px board 526.0px, key 227.3×49.0
+PASS Responsive width 390px board 332.0px, key 104.0×49.0
+PASS Responsive width 320px board 272.0px, key 80.7×49.0
+PASS Touch selects cell and enters digit
+PASS Touch undo
+41/41 PASS

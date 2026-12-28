@@ -1,7 +1,9 @@
-# Test record and limitations
+# Test record and verification
 
-- Independent bitmask backtracking confirmed exactly one solution for each of the three puzzles and agreement with the supplied solutions. Deterministic regeneration and valid reference SVG XML also passed. See puzzle-results.json and puzzle-log.txt.
-- Production JavaScript: 36/36 behavior assertions passed. The actual solution/app.js was executed to verify completion of all three difficulties, notes, undo, given locking, row/column/box conflicts, hint budget, restart, arrow navigation, and frozen completion time. See logic-results.json and logic-log.txt. This is an independent Node DOM event simulation, not actual Chromium paint; it does not prove touch or visible focus.
-- JavaScript syntax check passed: node --check solution/app.js.
-- The authoring executor could not run the automated browser suite: its /usr/bin/chromium wrapper lacked the underlying binary, the Playwright browser download returned HTTP 403, and the cloud browser could not connect to its isolated local HTTP server. tests/verify.py is a complete browser runner with desktop and mobile screenshot capture, ready for an accessible Chromium environment.
-- input/layout-reference.svg is original design input, not an actual page screenshot. No design rendering has been passed off as a browser screenshot or unexecuted browser check as passing.
+- Independent bitmask backtracking: all three supplied puzzles have exactly one solution; deterministic regeneration and SVG validity passed.
+- Production JavaScript: 36/36 Node DOM event-simulation assertions passed, including all three difficulty completions. This is supplemental logic verification, not browser rendering.
+- **Actual Chromium + Playwright automated suite: 41/41 passed**, including givens, conflicts, notes, undo, hints, restart, failure to win with conflicts, valid completion, timer freeze, six viewport widths (320, 390, 760, 768, 1024, 1440 CSS pixels), keyboard and emulated touch entry and undo; no uncaught JavaScript errors or external network requests.
+- Executed December 28, 2026 using the repository's GitHub-hosted standard Ubuntu runner. Source commit: 5109408bb2babceed29ff635282db64add9da144. Run: https://github.com/HAnNSharK/jingge-sudoku-visual-coding/actions/runs/52282318647 .
+- The six PNGs in evidence/ are unchanged screenshots captured by that browser run (full page, desktop and 390px mobile); test-results.json contains its actual structured findings. The browser artifact archive checksum is SHA-256 510f649e9aa7fd859fac1ede74995ef58f7787cf99b4682b4bce93935df3e847.
+- Mobile checks use browser viewport and touch emulation, not a physical phone. input/layout-reference.svg is original design input, not an actual page screenshot.
+- The initial authoring environment lacked a working Chromium binary; that limitation was resolved for verification by running the same script on the GitHub-hosted runner.

@@ -53,3 +53,7 @@ For full browser QA, install Playwright for Python and the official Chromium bro
     python tests/verify.py
 
 Set CHROMIUM_BIN to use another compatible Chromium executable. Browser QA uses a temporary local HTTP server and anonymous, nonpersistent browser contexts and writes actual screenshots and results to evidence/. See evidence/QA-NOTES.md for the current test record and limitations.
+
+## Online preview and verified browser results
+
+Play the deployed project: https://hannshark.github.io/jingge-sudoku-visual-coding/solution/ . A real Chromium run passed 41/41 assertions on desktop, narrow viewports and emulated touch. See evidence/test-results.json and the six actual screenshots; QA-NOTES.md distinguishes automated and physical-device limits. Reproduce with the included tests or the repository browser quality gate.
