@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
-<title id="title">静格数独 · 桌面设计参考</title><desc id="desc">暖纸色，墨绿型，左九宫格，右状态和输入操作的原创布局参考。</desc>
+<title id="title">Jing Grid · Desktop design reference</title><desc id="desc">Original warm paper and forest green layout with Sudoku on the left and status and controls on the right.</desc>
 <defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#304032" flood-opacity=".06"/></filter></defs>
-<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#223a32}.k{font-size:10px;font-weight:700;letter-spacing:1.75px;fill:#34795d}.muted{fill:#66776d}.num{font-family:Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<style>text{font-family:"Arial,Helvetica,sans-serif;fill:#223a32}.k{font-size:10px;font-weight:700;letter-spacing:1.75px;fill:#34795d}.muted{fill:#66776d}.num{font-family:Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect x="0" y="0" width="1440" height="900" fill="#f4f2ea" stroke="none" rx="0" />
 <rect x="0" y="0" width="1440" height="74" fill="#f7f5ee" stroke="none" rx="0" />
 <path d="M0 74 L1440 74" stroke="#dedfd6" stroke-width="1" fill="none"/>
@@ -14,23 +14,23 @@
 <rect x="182" y="44" width="9" height="9" fill="#dce6d9" stroke="none" rx="2" />
 <rect x="194" y="44" width="9" height="9" fill="#438267" stroke="none" rx="2" />
 <rect x="206" y="44" width="9" height="9" fill="#dce6d9" stroke="none" rx="2" />
-<text x="230" y="36" font-size="20" font-weight="700" text-anchor="start" >静格数独</text>
-<text x="230" y="51" font-size="9" font-weight="700" text-anchor="start" fill="#66776d" style="fill:#66776d" letter-spacing="2">JING GRID</text>
-<text x="1258" y="41" font-size="10" font-weight="600" text-anchor="end" fill="#66776d" style="fill:#66776d" letter-spacing="1.3">● DAILY MOMENT  /  静心一刻</text>
-<text x="182" y="116" font-size="11" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.5">● 逻辑练习  /  LOGIC PRACTICE</text>
-<text x="182" y="163" font-size="43" font-weight="700" text-anchor="start" font-family="Noto Serif CJK SC,Songti SC,serif">留一格，给自己。</text>
-<text x="182" y="191" font-size="14" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >九宫之间，只需要耐心、观察与一点点灵感。</text>
-<text x="980" y="138" font-size="12" font-weight="700" text-anchor="start" >题目难度  DIFFICULTY</text>
+<text x="230" y="36" font-size="20" font-weight="700" text-anchor="start" >Jing Grid</text>
+<text x="230" y="51" font-size="9" font-weight="700" text-anchor="start" fill="#66776d" style="fill:#66776d" letter-spacing="2">SUDOKU &amp; LOGIC</text>
+<text x="1258" y="41" font-size="10" font-weight="600" text-anchor="end" fill="#66776d" style="fill:#66776d" letter-spacing="1.3">● DAILY MOMENT  /  NO RUSH</text>
+<text x="182" y="116" font-size="11" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.5">● THE QUIET COLLECTION  /  LOGIC PRACTICE</text>
+<text x="182" y="163" font-size="43" font-weight="700" text-anchor="start" font-family="Georgia,serif">Make room for a little calm.</text>
+<text x="182" y="191" font-size="14" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Nine squares. A little patience, observation, and inspiration.</text>
+<text x="980" y="138" font-size="12" font-weight="700" text-anchor="start" >Difficulty  /  CHOOSE A PUZZLE</text>
 <rect x="980" y="148" width="278" height="45" fill="#e7e8df" stroke="none" rx="10" />
 <rect x="1074" y="152" width="90" height="37" fill="#223a32" stroke="none" rx="7" />
-<text x="1028" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#66776d" style="fill:#66776d" >入门</text>
-<text x="1119" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#fffdf6" style="fill:#fffdf6" >进阶</text>
-<text x="1210" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#66776d" style="fill:#66776d" >挑战</text>
+<text x="1028" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#66776d" style="fill:#66776d" >Easy</text>
+<text x="1119" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#fffdf6" style="fill:#fffdf6" >Medium</text>
+<text x="1210" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#66776d" style="fill:#66776d" >Hard</text>
 <rect x="182" y="222" width="636" height="642" fill="#fffdf7" stroke="#dfe2d7" rx="18" filter="url(#shadow)"/>
 <text x="206" y="255" font-size="10" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.7">PUZZLE 01</text>
-<text x="206" y="285" font-size="21" font-weight="700" text-anchor="start" >一方九宫</text>
-<rect x="689" y="255" width="105" height="25" fill="#f0f5ec" stroke="#dce5d7" rx="14" />
-<text x="741.5" y="271" font-size="10" font-weight="500" text-anchor="middle" fill="#385a45" style="fill:#385a45" >● 进阶 · 34 已知</text>
+<text x="206" y="285" font-size="21" font-weight="700" text-anchor="start" >The nine squares</text>
+<rect x="660" y="255" width="134" height="25" fill="#f0f5ec" stroke="#dce5d7" rx="14" />
+<text x="727" y="271" font-size="10" font-weight="500" text-anchor="middle" fill="#385a45" style="fill:#385a45" >● Medium · 34 given</text>
 <rect x="237" y="306" width="526" height="526" fill="#fffef9" stroke="#355346" rx="8" />
 <rect x="471.47777777777776" y="306.7" width="57.044444444444444" height="57.044444444444444" fill="#fbfbf5" stroke="none" rx="0" />
 <text x="500.0" y="344.22222222222223" font-size="27" font-weight="700" text-anchor="middle" fill="#273a31" style="fill:#273a31" class="num">2</text>
@@ -118,41 +118,41 @@
 <path d="M237 773.5555555555555 L763 773.5555555555555" stroke="#c9d4c8" stroke-width="1" fill="none"/>
 <rect x="237" y="306" width="526" height="526" fill="none" stroke="#355346" rx="8" stroke-width="2"/>
 <rect x="207" y="844" width="8" height="8" fill="#263d32" stroke="none" rx="2" />
-<text x="220" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >已知数字</text>
-<rect x="294" y="844" width="8" height="8" fill="#34795d" stroke="none" rx="2" />
-<text x="307" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >我的答案</text>
-<rect x="383" y="844" width="8" height="8" fill="#b9d2b6" stroke="none" rx="2" />
-<text x="396" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >候选笔记</text>
-<text x="794" y="852" font-size="10" font-weight="400" text-anchor="end" fill="#829084" style="fill:#829084" >每行、每列、每宫 1–9 各一次</text>
+<text x="220" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Given</text>
+<rect x="281" y="844" width="8" height="8" fill="#34795d" stroke="none" rx="2" />
+<text x="294" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Your answers</text>
+<rect x="382" y="844" width="8" height="8" fill="#b9d2b6" stroke="none" rx="2" />
+<text x="395" y="852" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Notes</text>
+<text x="794" y="852" font-size="10" font-weight="400" text-anchor="end" fill="#829084" style="fill:#829084" >1–9 once per row, column, and box</text>
 <rect x="840" y="222" width="418" height="238" fill="#fffdf7" stroke="#dfe2d7" rx="18" filter="url(#shadow)"/>
 <text x="861" y="255" font-size="10" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.7">01 / STATUS</text>
-<text x="861" y="282" font-size="18" font-weight="700" text-anchor="start" >这一步，慢慢来</text>
-<text x="861" y="321" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >用时</text>
-<text x="1063" y="321" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >已填空格</text>
+<text x="861" y="282" font-size="18" font-weight="700" text-anchor="start" >At your own pace</text>
+<text x="861" y="321" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Time</text>
+<text x="1063" y="321" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Cells filled</text>
 <text x="861" y="357" font-size="31" font-weight="600" text-anchor="start" fill="#274b3a" style="fill:#274b3a" class="num">00:00</text>
 <text x="1063" y="357" font-size="31" font-weight="600" text-anchor="start" fill="#274b3a" style="fill:#274b3a" class="num">0</text>
 <text x="1087" y="356" font-size="16" font-weight="500" text-anchor="start" fill="#7a893e" style="fill:#7a893e" >/ 47</text>
 <path d="M1044 316 L1044 360" stroke="#dde2d7" stroke-width="1" fill="none"/>
-<text x="861" y="387" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >完成进度</text>
+<text x="861" y="387" font-size="11" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Progress</text>
 <text x="1237" y="387" font-size="11" font-weight="700" text-anchor="end" fill="#34795d" style="fill:#34795d" >0%</text>
 <rect x="861" y="395" width="376" height="7" fill="#e6e9df" stroke="none" rx="4" />
-<text x="861" y="429" font-size="12" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >选一个空格，开始今天的练习。</text>
+<text x="861" y="429" font-size="12" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >Select an empty cell to start.</text>
 <rect x="840" y="476" width="418" height="335" fill="#fffdf7" stroke="#dfe2d7" rx="18" filter="url(#shadow)"/>
 <text x="861" y="507" font-size="10" font-weight="700" text-anchor="start" fill="#34795d" style="fill:#34795d" letter-spacing="1.7">02 / TOOLS</text>
-<text x="861" y="534" font-size="18" font-weight="700" text-anchor="start" >落笔之前</text>
+<text x="861" y="534" font-size="18" font-weight="700" text-anchor="start" >Make your move</text>
 <rect x="861" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
 <text x="905.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >↶</text>
-<text x="905.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >撤销</text>
+<text x="905.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >Undo</text>
 <rect x="957" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
 <text x="1001.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >⌫</text>
-<text x="1001.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >擦除</text>
+<text x="1001.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >Erase</text>
 <rect x="1053" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
 <text x="1097.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >✎</text>
-<text x="1097.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >笔记</text>
-<text x="1132" y="561" font-size="9" font-weight="500" text-anchor="end" fill="#59755c" style="fill:#59755c" >关</text>
+<text x="1097.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >Notes</text>
+<text x="1132" y="561" font-size="9" font-weight="500" text-anchor="end" fill="#59755c" style="fill:#59755c" >Off</text>
 <rect x="1149" y="550" width="89" height="56" fill="#f1f4ec" stroke="#dee5d8" rx="8" />
 <text x="1193.5" y="573" font-size="21" font-weight="500" text-anchor="middle" fill="#487f62" style="fill:#487f62" >✧</text>
-<text x="1193.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >提示</text>
+<text x="1193.5" y="594" font-size="11" font-weight="600" text-anchor="middle" >Hint</text>
 <text x="1228" y="561" font-size="9" font-weight="500" text-anchor="end" fill="#59755c" style="fill:#59755c" >3</text>
 <rect x="861" y="617" width="120" height="44" fill="#fefef9" stroke="#dce3d8" rx="8" />
 <text x="921" y="646" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">1</text>
@@ -182,11 +182,11 @@
 <text x="1175" y="744" font-size="24" font-weight="600" text-anchor="middle" fill="#3a6c52" style="fill:#3a6c52" class="num">9</text>
 <text x="1227" y="751" font-size="9" font-weight="400" text-anchor="end" fill="#7b897b" style="fill:#7b897b" >4</text>
 <rect x="861" y="774" width="376" height="26" fill="none" stroke="#d5dbd0" rx="8" />
-<text x="1049" y="791" font-size="12" font-weight="600" text-anchor="middle" fill="#69786d" style="fill:#69786d" >↻ 重开本题</text>
+<text x="1049" y="791" font-size="12" font-weight="600" text-anchor="middle" fill="#69786d" style="fill:#69786d" >↻ Restart puzzle</text>
 <rect x="840" y="821" width="418" height="43" fill="none" stroke="#d2dacd" rx="12" stroke-dasharray="4 3"/>
 <text x="852" y="839" font-size="19" font-weight="400" text-anchor="start" fill="#73957c" style="fill:#73957c" >✳</text>
-<text x="877" y="838" font-size="11" font-weight="600" text-anchor="start" fill="#345d48" style="fill:#345d48" >不急，慢慢想。  1–9 落笔 · 方向键选格</text>
-<text x="877" y="854" font-size="10" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >N 笔记 · Ctrl/⌘+Z 撤销 · Delete 擦除</text>
-<text x="182" y="886" font-size="10" font-weight="400" text-anchor="start" fill="#829084" style="fill:#829084" >静格数独 · 01</text>
-<text x="1258" y="886" font-size="10" font-weight="400" text-anchor="end" fill="#829084" style="fill:#829084" >专注于当下，每一格都是小小的胜利。</text>
+<text x="877" y="838" font-size="11" font-weight="600" text-anchor="start" fill="#345d48" style="fill:#345d48" >Take your time.  1–9 to enter · Arrows to navigate</text>
+<text x="877" y="854" font-size="10" font-weight="400" text-anchor="start" fill="#66776d" style="fill:#66776d" >N: Notes · Ctrl/⌘+Z: Undo · Del: Erase</text>
+<text x="182" y="886" font-size="10" font-weight="400" text-anchor="start" fill="#829084" style="fill:#829084" >JING GRID · 01</text>
+<text x="1258" y="886" font-size="10" font-weight="400" text-anchor="end" fill="#829084" style="fill:#829084" >Stay present. Every square is a small victory.</text>
 </svg>

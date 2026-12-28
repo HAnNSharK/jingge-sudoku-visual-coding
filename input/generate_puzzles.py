@@ -47,7 +47,7 @@ def create(seed,target):
     return g, solved,seed
 def generate():
     puzzles=[]
-    for key,name,target,seed in [('easy','入门',42,1068301),('medium','进阶',34,1068302),('hard','挑战',27,1068303)]:
+    for key,name,target,seed in [('easy','Easy',42,1068301),('medium','Medium',34,1068302),('hard','Hard',27,1068303)]:
         grid,solved,actual=create(seed,target)
         puzzles.append({'id':key,'name':name,'clues':target,'seed':actual,'grid':grid,'solution':solved})
     return {'version':1,'puzzles':puzzles}

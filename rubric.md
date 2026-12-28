@@ -1,32 +1,31 @@
-# 评测 Rubric（每项 0/1；总分 20 分）
+# Evaluation rubric · 20 points
+Award one point per independently observable passing item, zero otherwise. Inputs are brief.md, the original reference SVG, and fixed puzzle JSON under input/. Run the reference implementation with the local HTTP server. Evaluate in an actual browser at a minimum of 1440×900 and 390×844. Exact pixel matching is not required; inspect the visual hierarchy and observable interaction. Do not treat the reference implementation's win flag as a substitute for checking correct Sudoku rules.
 
-输入为 brief.md、input/ 下原创布局 SVG 与固定题库 JSON。参考实现可通过本地 HTTP 服务打开 solution/。评测应使用真实浏览器、至少 1440×900 与 390×844 两种尺寸，不要求逐像素完全一致，但应判断以下可见与可执行条件。不得借用参考答案中的胜利旗标作为正确性替代测试。
-
-| 编号 | 类别 | 得 1 分的可观察条件（否则 0 分） |
+| ID | Category | Award 1 point only if all conditions are met |
 |---|---|---|
-| V1 | 视觉 | 暖白/纸色页面背景、深墨绿主要文字、淡绿操作/选择态形成一致色系，与参考图的视觉层级一致。 |
-| V2 | 视觉 | 桌面同时呈现左棋盘、右状态与工具数字盘；品牌、标题、难度、棋盘、状态、工具各区可见、层次清晰；无遮挡。 |
-| V3 | 视觉 | 81 个等宽等高单元排列为 9×9，每三个单元有明显加粗宫线；网格整体宽高差 ≤2px。 |
-| V4 | 视觉 | 固定数字与玩家填入、候选笔记大小/颜色不同；当前选格、同组参考、冲突及提示来源可见或辅助语义明确。 |
-| V5 | 视觉 | 390×844 纵向布局不横向溢出；数字盘按钮高宽均 ≥44 CSS px，所有功能可滚动到达。 |
-| V6 | 视觉 | 在键盘聚焦时有可见焦点状态；笔记开/关、提示剩余、撤销失效均有明显状态。 |
-| F1 | 功能 | 三档可切换，分别载入输入文件中 42/34/27 已知数的唯一解题；默认进阶。 |
-| F2 | 功能 | 选择任意空格，用数字键盘或键盘按键 1–9 均能写入，进度按填写的空格增加。 |
-| F3 | 功能 | 对已知数字普通输入、擦除、记笔记均不改变，也不加入可撤销历史。 |
-| F4 | 功能 | 在同一行/列/宫填重复数字，至少相关冲突格有红色显著状态；撤销/改正后正确消失。 |
-| F5 | 功能 | 笔记开关开启可在一个空格放入多个不同候选，再键入同一个值可切换移除；候选不计入已填数。 |
-| F6 | 功能 | 撤销能恢复一次数字、一次候选、一次擦除、一次提示之前的内容。 |
-| F7 | 功能 | 提示在合法所选空格填入已知正确解，笔记清除，提示次数 -1；已正确、已知、未选格无消耗，最多三次；撤销提示恢复其预算。 |
-| F8 | 功能 | 计时开始后前进；重开恢复固定题面、计时 00:00、历史清空、3 次提示及未完成状态。 |
-| F9 | 功能 | 全盘写满但有冲突时不算胜利；正确 81 格才显示完成信息，计时不再变化，可重开。 |
-| F10 | 功能 | 方向键选格，边界不越界；Delete/Backspace 擦除，N 切换笔记，Ctrl/Cmd+Z 撤销。 |
-| F11 | 功能 | 手机触控选择与数字盘点击可完成录入和撤销。 |
-| Q1 | 定量 | 使用独立求解计数验证三道题恰好各一个解，与 JSON solution 一致；生成脚本同输入种子产出相同题库。 |
-| Q2 | 定量 | 页面正常加载、执行一次完整游戏，无 JavaScript 未捕获错误；不访问非本地资源，无框架、CDN 或外部字体请求。 |
-| Q3 | 定量 | README 中的 python -m http.server 8000 命令可启动；文件与来源记录、可复现 QA、实际截图齐全。 |
+| V1 | Visual | The warm paper background, forest-green text, and muted green controls and selections form a cohesive palette matching the reference hierarchy. |
+| V2 | Visual | Desktop displays the board on the left and status, tools, and keypad on the right. Brand, introduction, difficulty selection, board, status, and tools are distinct and unobstructed. |
+| V3 | Visual | Exactly 81 equal-sized cells form a 9×9 grid, with visibly stronger 3×3 box dividers. Overall board width and height differ by no more than 2 CSS pixels. |
+| V4 | Visual | Givens, user entries, and candidates differ in size/color. Selection, related cells, conflicts, and hint-provided answers have visibly distinct or clearly accessible states. |
+| V5 | Visual | At 390×844, the page stacks vertically without horizontal overflow. Keypad button width and height are both at least 44 CSS px. Every control is reachable by scrolling. |
+| V6 | Visual | Keyboard focus is visible; note mode, remaining hints, and the disabled undo state are clearly indicated. |
+| F1 | Function | Three selectable difficulty levels load the supplied unique-solution grids with 42, 34, and 27 given digits. Medium is selected by default. |
+| F2 | Function | A selected blank cell accepts 1–9 from the on-screen keypad and physical keyboard, and the filled count increases. |
+| F3 | Function | Ordinary input, erase, and note mode cannot change givens or add a move to undo history. |
+| F4 | Function | Duplicate digits within a row, column, or box visibly highlight the relevant conflicting cells. Correcting or undoing the conflict removes the highlight. |
+| F5 | Function | Note mode supports multiple distinct candidates in one empty cell; entering the same digit again removes that note. Notes do not count as filled cells. |
+| F6 | Function | Undo restores earlier state after entering a digit, editing notes, erasing, and accepting a hint. |
+| F7 | Function | A hint enters the correct solution digit, removes notes, and spends one hint for a blank or incorrect editable cell. Given/correct/unselected cells do not spend hints. There are at most three hints, and undo restores the hint budget. |
+| F8 | Function | Time advances during play. Restart restores the original puzzle, 00:00 time, empty undo history, three hints, and an unfinished state. |
+| F9 | Function | A full grid with a conflict does not trigger victory. A correct full grid does, freezes the timer, and allows restart. |
+| F10 | Function | Arrow keys navigate without exceeding board boundaries, Delete/Backspace erases, N toggles notes, and Ctrl/Cmd+Z undoes a move. |
+| F11 | Function | A touch user can select a cell, enter a digit via the on-screen keypad, and undo. |
+| Q1 | Quantitative | An independent solver counts exactly one solution per puzzle, matching the JSON solution. The supplied generator reproduces the same puzzle data from its fixed seed. |
+| Q2 | Quantitative | A full browser game runs without uncaught JavaScript errors or external resource requests. No framework, CDN, or remote font is used. |
+| Q3 | Quantitative | The documented python -m http.server 8000 command starts the implementation. Source records, reproducible QA, and accurately labeled test evidence are included. |
 
-## 操作说明
-- 题目数据中 0 表示待填，顺序为行优先、每行九个数字；不要直接把答案读给玩家。
-- F4 可独立构造同行、同列、同宫（不同行列）冲突。若测试环境只能比较 CSS，用冲突类与实际底色同时核对。
-- F9 用 JSON 解填写一遍，先在某一空格故意使用其他数字，确认满盘不获胜；纠正后再检查完成态。
-- 本 Rubric 针对任务，不声称任何商业验收机构认证。
+## Test notes
+- Each puzzle array uses row-major order, nine digits per row. Zero denotes an empty cell. Do not expose solution data to a player as UI.
+- For F4, construct separate row, column, and box conflicts, including a same-box example that is not in the same row or column. Check conflict CSS state and paint.
+- For F9, use the supplied solution to fill the board but intentionally enter a different digit in one empty cell. Confirm no victory; correct it and confirm completion.
+- This rubric is task-specific; it makes no claim of independent commercial certification.

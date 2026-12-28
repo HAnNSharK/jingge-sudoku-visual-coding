@@ -1,15 +1,15 @@
-# 素材与许可说明
+# Provenance and permitted use
 
-这是为 Visual Coding 题制作的全新原创合成材料，不是已有客户项目、网页复刻、个人隐私数据或第三方商业素材。无收集个人信息或远程请求。
+This is newly created original synthetic material for the Visual Coding benchmark. It is not an existing customer project, a reproduction of a third-party website, private personal data, or third-party commercial assets. It collects no personal information and makes no remote requests.
 
-| 文件/素材 | 来源 |
+| File or material | Provenance |
 |---|---|
-| brief.md, rubric.md, README.md | 本次原创拟题文本，根据委托规格独立编写；未转录商业网页。 |
-| input/layout-reference.svg | 本次原创 SVG 布局、九宫格标志和文本，使用内联基本几何与文字；generate_reference.py 可复现。 |
-| input/puzzles.json | 本次原创算法生成：确定种子 1068301/1068302/1068303，经解计数唯一性门禁，非抓取题库。每题实际 seed 见 JSON。 |
-| solution/ 中 HTML、CSS、JS | 本次独立生成的响应式参考实现，未引入第三方代码、图标文件、JS/CSS 框架、图片、外部字体或收费资产。 |
-| 页面文字与图标 | 原创文案、通用数字与 Unicode 字符；CSS 字体回退为用户系统已有字体，未附带或再分发字体文件。 |
-| evidence/ | 对本次参考实现的实际离线测试记录；真实浏览器检查见 QA-NOTES.md。不含外部网站、账号或个人数据。 |
-| tests/verify.py | 本次原创测试脚本；Playwright/Chromium 是测试环境工具，不随作品打包、更非成品依赖。 |
+| brief.md, rubric.md, README.md | Original text independently written for the commission specification, not copied from commercial websites. |
+| input/layout-reference.svg | Original SVG layout, grid mark, and text using inline geometry and lettering. Reproducible with generate_reference.py. |
+| input/puzzles.json | Original algorithmically generated puzzles: deterministic seeds 1068301, 1068302, and 1068303, subject to solution-count uniqueness validation. Not scraped from a puzzle database. The actual seed for each puzzle is in the JSON. |
+| HTML, CSS, and JavaScript under solution/ | Independently generated responsive implementation. No third-party code, icon files, JavaScript/CSS framework, images, external fonts, or paid assets are included. |
+| UI text and symbols | Original copy, common numerals, and Unicode symbols. CSS uses the user's existing system fonts as fallbacks; no font files are bundled or redistributed. |
+| evidence/ | Actual offline test records for this reference implementation; consult QA-NOTES.md for real browser verification status. It contains no external website, account, or personal data. |
+| tests/verify.py | Original test script. Playwright and Chromium are test-environment tools, not bundled with the deliverable and not runtime dependencies. |
 
-**交付使用许可声明：** 本交付的原创内容（委托、题库、参考图、成品代码及评分材料）授权本次委托方及其授权的评测参与方复制、改编、纳入数据集、训练模型、评测及基准构建，并可为这些目的进行分享和处理。公开仓库供交付访问与验证，不意味着向所有第三方转让权利，也不将第三方软件、系统字体、商标、肖像或不可放弃权利纳入本声明。
+**Deliverable use authorization:** The original contents of this delivery (the commission, puzzle data, reference image, finished implementation, and evaluation materials) may be copied, adapted, included in datasets, used for model training, evaluation, and benchmark construction, and shared and processed for those purposes by the commissioning buyer and the evaluation participants authorized by that buyer. A public repository facilitates access to and verification of the delivery; it does not transfer rights to all third parties, or extend this authorization to third-party software, system fonts, trademarks, likenesses, or rights that cannot be waived.

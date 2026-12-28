@@ -20,10 +20,10 @@ function start(id = "medium") {
   selected = -1; noteMode = false; history = []; hintsLeft = 3; done = false; elapsed = 0; started = performance.now();
   $("#win").hidden = true;
   all("[data-difficulty]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.difficulty === current.id)));
-  $("#puzzle-badge").textContent = current.name + " · " + current.clues + " 已知";
+  $("#puzzle-badge").textContent = current.name + " · " + current.clues + " given";
   $("#total").textContent = String(81-current.clues);
   board.setAttribute("aria-busy","false");
-  message("选一个空格，开始今天的练习。"); render(); tick();
+  message("Select an empty cell to start."); render(); tick();
 }
 function setup() {
   for(let r=0;r<9;r++){
@@ -57,7 +57,7 @@ function render() {
     const v=values[i],given=isGiven(i),hasConflict=isConflict(i),ns=notes[i];
     cell.className=["cell",given?"given":"",selected===i?"selected":"",selected>=0&&peers(selected,i)?"peer":"",selected>=0&&values[selected]&&values[selected]===v?"same":"",hinted[i]?"hinted":"",hasConflict?"conflict":""].filter(Boolean).join(" ");
     cell.tabIndex=i===focusIndex?0:-1;cell.setAttribute("aria-selected",String(i===selected));cell.setAttribute("aria-readonly",String(given||done));
-    cell.setAttribute("aria-label","第 "+(Math.floor(i/9)+1)+" 行，第 "+(i%9+1)+" 列，"+(v?String(v)+(given?"，已知":hinted[i]?"，提示":""):ns.length?"候选 "+ns.join("、"):"空白")+(hasConflict?"，冲突":""));
+    cell.setAttribute("aria-label","Row "+(Math.floor(i/9)+1)+", column "+(i%9+1)+", "+(v?String(v)+(given?", given":hinted[i]?", hint":""):ns.length?"Notes "+ns.join(", "):"empty")+(hasConflict?", conflict":""));
     cell.replaceChildren();
     if(v) cell.textContent=String(v);
     else if(ns.length){
@@ -69,29 +69,29 @@ function render() {
   const percent=Math.round(100*count/(81-current.clues));
   $("#filled").textContent=String(count);$("#progress-text").textContent=percent+"%";$("#progress-bar").style.width=percent+"%";$(".track").setAttribute("aria-valuenow",String(percent));
   $("#undo").disabled=history.length===0 || done;$("#erase").disabled=done;$("#hint").disabled=hintsLeft===0 || done;$("#notes").disabled=done;
-  $("#notes").setAttribute("aria-pressed",String(noteMode));$("#notes-label").textContent=noteMode?"开":"关";$("#hints-left").textContent=String(hintsLeft);
+  $("#notes").setAttribute("aria-pressed",String(noteMode));$("#notes-label").textContent=noteMode?"On":"Off";$("#hints-left").textContent=String(hintsLeft);
   all(".numkey").forEach(b=>{const n=Number(b.dataset.digit);b.querySelector("small").textContent=Math.max(0,9-values.filter(v=>v===n).length); b.disabled=done;});
 }
 function finishCheck() {
   if(values.every(n=>n!==0)&&!anyConflicts()){
-    tick();done=true;$("#win-detail").textContent="用时 "+fmt(elapsed)+" · "+current.name+" · 使用提示 "+(3-hintsLeft)+" 次";
-    $("#win").hidden=false;message("全部填对。今日练习完成！","success");render();return;
+    tick();done=true;$("#win-detail").textContent="Time "+fmt(elapsed)+" · "+current.name+" · Hints used: "+(3-hintsLeft);
+    $("#win").hidden=false;message("All correct. Puzzle complete!","success");render();return;
   }
-  if(anyConflicts())message("发现重复数字，请检查已标红的格子。","warning");
-  else message("继续你的节奏。");
+  if(anyConflicts())message("Duplicate digits found. Check the highlighted cells.","warning");
+  else message("Keep going at your own pace.");
 }
 function editGuard() {
   if(!ready()||done)return false;
-  if(selected<0){message("请先选一个空格。");return false;}
-  if(isGiven(selected)){message("这是已知数字，不可修改。");return false;}return true;
+  if(selected<0){message("Select an empty cell first.");return false;}
+  if(isGiven(selected)){message("This is a given digit and cannot be changed.");return false;}return true;
 }
 function enter(n) {
   if(!editGuard())return;
   if(noteMode){
-    if(values[selected]){message("先擦除答案，才能记录候选。");return;}
+    if(values[selected]){message("Erase your answer before adding notes.");return;}
     snapshot();
     const ns=notes[selected];notes[selected]=ns.includes(n)?ns.filter(v=>v!==n):[...ns,n].sort((a,b)=>a-b);
-    message(notes[selected].length?"已记录候选。":"已移除候选。");render();return;
+    message(notes[selected].length?"Note added.":"Note removed.");render();return;
   }
   if(values[selected]===n)return;
   snapshot();values[selected]=n;notes[selected]=[];hinted[selected]=false;
@@ -105,17 +105,17 @@ function erase(){
 function undo(){
   if(!ready()||done||!history.length)return;
   let state=history.pop();values=state.values;notes=state.notes;hinted=state.hinted;hintsLeft=state.hintsLeft;selected=state.selected;
-  render();if(anyConflicts())message("已撤销。仍有冲突格子。","warning");else message("已撤销上一步。");
+  render();if(anyConflicts())message("Last move undone. Conflicts remain.","warning");else message("Last move undone.");
 }
 function toggleNotes(){
   if(!ready()||done)return;
-  noteMode=!noteMode;message(noteMode?"笔记模式开启：数字会成为小号候选。":"笔记模式关闭：数字将直接填入格子。");render();
+  noteMode=!noteMode;message(noteMode?"Notes on: digits become small candidates.":"Notes off: enter digits as answers.");render();
 }
 function hint(){
   if(!editGuard()||hintsLeft===0)return;
-  if(values[selected]===current.solution[selected]){message("这一格已正确，请选一个其他空格。");return;}
+  if(values[selected]===current.solution[selected]){message("This cell is already correct. Choose another cell.");return;}
   snapshot();values[selected]=current.solution[selected];notes[selected]=[];hinted[selected]=true;hintsLeft--;
-  render();finishCheck();if(!done&&!anyConflicts())message("已给出提示，剩余 "+hintsLeft+" 次。");
+  render();finishCheck();if(!done&&!anyConflicts())message("Hint used. "+hintsLeft+" remaining.");
 }
 document.addEventListener("keydown",e=>{
   if(!ready()||e.altKey)return;
@@ -133,6 +133,6 @@ document.addEventListener("keydown",e=>{
 });
 setup();board.setAttribute("aria-busy","true");
 fetch("../input/puzzles.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
-  if(!Array.isArray(data.puzzles)||data.puzzles.length!==3)throw Error("题库格式不正确");
+  if(!Array.isArray(data.puzzles)||data.puzzles.length!==3)throw Error("Invalid puzzle data");
   puzzles=data.puzzles;start();timer=setInterval(tick,250);
-}).catch(()=>{board.setAttribute("aria-busy","false");message("题库载入失败，请按照 README 使用本地 HTTP 服务。","warning");});
+}).catch(()=>{board.setAttribute("aria-busy","false");message("Puzzle data could not load. See the README for local HTTP setup.","warning");});

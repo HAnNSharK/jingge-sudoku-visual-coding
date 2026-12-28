@@ -3,7 +3,7 @@
   "puzzles": [
     {
       "id": "easy",
-      "name": "入门",
+      "name": "Easy",
       "clues": 42,
       "seed": 1068301,
       "grid": [
@@ -175,7 +175,7 @@
     },
     {
       "id": "medium",
-      "name": "进阶",
+      "name": "Medium",
       "clues": 34,
       "seed": 1068302,
       "grid": [
@@ -347,7 +347,7 @@
     },
     {
       "id": "hard",
-      "name": "挑战",
+      "name": "Hard",
       "clues": 27,
       "seed": 1068303,
       "grid": [

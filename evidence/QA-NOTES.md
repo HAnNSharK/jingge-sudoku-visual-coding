@@ -1,6 +1,7 @@
-# 实测记录与限制
-- 独立 bitmask 回溯：3 道题各 1 个解且与题库答案一致，确定性重建一致，SVG XML 有效，见 puzzle-results.json 与 puzzle-log.txt。
-- 生产 JS：36/36 行为断言通过，实际执行 solution/app.js，验证三档完成、笔记/撤销、固定数锁定、同行/列/宫冲突、提示预算、重开、键盘导航与完成计时冻结。见 logic-results.json 与 logic-log.txt。这是独立 Node DOM 事件模拟，不是 Chromium 实际渲染，也不证明触屏/焦点可视。
-- node --check solution/app.js 成功。
-- 当前创作子环境无法执行浏览器自动化：系统 /usr/bin/chromium 是包装器但底层 Chromium 二进制缺失；官方 Playwright 浏览器安装下载返回 HTTP 403；云浏览器无法连接隔离本地 HTTP 服务。tests/verify.py 已准备完整浏览器回归与真实桌面/移动截图捕获，待可连接 Chromium 的环境运行。
-- input/layout-reference.svg 是原创设计参考，而非实际页面截图。没有以 SVG 代替实机截图或声称未执行的浏览器检查已通过。
+# Test record and limitations
+
+- Independent bitmask backtracking confirmed exactly one solution for each of the three puzzles and agreement with the supplied solutions. Deterministic regeneration and valid reference SVG XML also passed. See puzzle-results.json and puzzle-log.txt.
+- Production JavaScript: 36/36 behavior assertions passed. The actual solution/app.js was executed to verify completion of all three difficulties, notes, undo, given locking, row/column/box conflicts, hint budget, restart, arrow navigation, and frozen completion time. See logic-results.json and logic-log.txt. This is an independent Node DOM event simulation, not actual Chromium paint; it does not prove touch or visible focus.
+- JavaScript syntax check passed: node --check solution/app.js.
+- The authoring executor could not run the automated browser suite: its /usr/bin/chromium wrapper lacked the underlying binary, the Playwright browser download returned HTTP 403, and the cloud browser could not connect to its isolated local HTTP server. tests/verify.py is a complete browser runner with desktop and mobile screenshot capture, ready for an accessible Chromium environment.
+- input/layout-reference.svg is original design input, not an actual page screenshot. No design rendering has been passed off as a browser screenshot or unexecuted browser check as passing.

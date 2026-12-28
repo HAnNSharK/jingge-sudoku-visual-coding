@@ -1,19 +1,19 @@
-# 静格数独 · 产品委托（原创拟题）
-**类别：Visual Coding / 中等难度 / 纯前端**
+# Jing Grid · Product commission (original benchmark)
+**Category:** Visual Coding / Medium difficulty / Client-side only
 
-以下为本题原创模拟产品委托，不代表真实客户身份、访谈或已有商业项目。
+This is an original, simulated product commission. It does not represent a real customer's identity, interview, or existing commercial project.
 
-我希望做一个安静、不花哨的中文数独网页，适合在工作间隙打开玩一会儿。名字叫「静格数独」。它应该像一份精心排版的纸面谜题：暖白底、墨绿色文字、清晰的九宫格和淡绿色选中状态，不要加入登录、广告、排行榜或外部数据。
+I'd like a quiet, uncluttered English-language Sudoku game that I can open during a break. Let's call it Jing Grid. It should feel like a carefully typeset paper puzzle: warm white, forest-green text, crisp boxes, and a subtle green selection state. Please avoid sign-ins, advertising, leaderboards, or external data.
 
-## 第一轮：核心体验
-- 参考附件 input/layout-reference.svg 制作响应式界面。桌面左侧为醒目的 9×9 棋盘，右侧为题目状态、工具、数字键盘；小屏幕自然纵向排列。每个 3×3 宫的分界明显强于普通格线。
-- 从「入门／进阶／挑战」选择三道固定且各自只有一个解的谜题。默认进阶。空格可填写 1–9，固定题面不可改（包括橡皮和笔记）。数字键盘和实体键盘均可使用；鼠标、触屏选格均可操作。
-- 普通输入时同一行、列或宫内重复数字须突出显示冲突，不直接禁止输入。从未冲突的普通格子可切换为候选草稿，一个格子可以标记多个不同候选。
-- 计时从题目载入开始，显示已填空格数与进度；重开恢复选中难度的初始题面；撤销恢复前一步，包括笔记、擦除和提示。
-- 提示填入当前所选空格的正确答案；若已有错误数字，允许提示纠正，若已正确/固定/未选格则提示下一步操作且不消耗次数。每题最多三次提示。
-- 全部 81 格符合法则且填满后显示清晰完成状态并冻结计时；可重开。未完成时不要显示胜利，不仅仅检查填满。
+## Round 1 · Core experience
+- Follow the attached desktop layout reference in input/layout-reference.svg. Place a prominent 9×9 board on the left and the puzzle status, tools, and number keypad on the right. Small screens should naturally stack the panels. Each 3×3 box boundary must be visibly stronger than an ordinary cell line.
+- Offer three fixed puzzles called Easy, Medium, and Hard, each with exactly one solution. Default to Medium. Blank cells accept digits 1–9; the original givens must remain immutable, including in erase and note modes. Support the on-screen number keypad, physical keyboard, mouse, and touch.
+- In ordinary input mode, visibly highlight digits that repeat in their row, column, or box; do not prevent the entry. Empty editable cells can hold multiple candidate notes.
+- Start the timer when the puzzle loads, and display both the number of filled editable cells and percentage progress. Restart restores the initial puzzle for the current difficulty. Undo restores the preceding move, including notes, erasing, and hints.
+- A hint enters the correct answer in the selected blank cell or replaces an incorrect entry. Selecting a correct cell, a given cell, or no cell should give guidance without using a hint. Allow at most three hints per puzzle.
+- Display a clear success message only when all 81 cells are filled and satisfy Sudoku rules. Freeze the timer after completion, and keep restart available. A filled but invalid board must never count as a win.
 
-## 第二轮：交互精修
-请补上方向键在棋盘上导航，Delete / Backspace 擦除，1–9 输入，N 开关笔记，Ctrl/Cmd+Z 撤销的快捷键。笔记按钮状态应有明显反馈；固定数字、玩家答案、候选、冲突和提示填入的来源须易区分。计时和进度随游戏更新，按钮边界、触屏点击面积及键盘焦点清楚。不要访问网络，不需要框架、安装包或远程字体。
+## Round 2 · Interaction polish
+Please add arrow-key navigation, Delete/Backspace to erase, 1–9 to enter a digit, N to toggle notes, and Ctrl/Cmd+Z to undo. Show a clear note-mode state. Visually distinguish givens, player answers, candidates, conflicts, and answers supplied by hints. Keep time and progress current, boundaries crisp, touch targets generous, and keyboard focus visible. Do not use a framework, network service, external package, or remote font.
 
-验收基准见 rubric.md。原始参考图为一屏桌面 1440×900，适当调整细部像素以满足响应式和可访问性，不要求逐像素复刻。
+See rubric.md for objective acceptance criteria. The original visual reference is a 1440×900 desktop composition. Responsive and accessibility adjustments are welcome; pixel-perfect replication is not required.
